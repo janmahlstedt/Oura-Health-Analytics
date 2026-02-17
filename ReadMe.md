@@ -10,7 +10,7 @@ This project was developed to bypass the data visualization limitations of the O
     - 7-day Moving Averages for Sleep and Readiness to filter daily "noise."
     - **Balance Gap Analysis**: Quantifies the delta between physical capacity (Readiness) and recovery (Sleep).
     - **Pearson Correlation Matrix**: Visualizes the relationship between activity levels and biological recovery.
-- **European Localization**: Dates formatted as `DD Mon YY` for standardized reporting.
+- **European Localization**: Dates formatted as `DD Mon YY` for a more global visibility.
 
 ## Technical Architecture
 The pipeline is built using the Python data science stack:
@@ -30,5 +30,6 @@ The pipeline is built using the Python data science stack:
 **Jan P. Mahlstedt** is a **Product Management Expert** and **Industrial Engineer** with over 20 years of experience across Technology, Telecoms, and Finance in Germany, the UK, France, and the USA. 
 
 A leader at the interface of **marketing and technology**, Jan is an inventor holding a **European Patent** for a breakthrough mobile email method that simplified connectivity for millions. He is also a **Certified European Financial Analyst (CEFA)**.
+
 
 Driven by a passion for delivering **great customer experiences**, Jan is currently leveraging his background in customer-focused innovation and technical expertise to build AI-driven digital operations and data analytics solutions.
