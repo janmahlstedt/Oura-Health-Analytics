@@ -1,0 +1,9 @@
+# Ignore personal health data
+oura_data/
+*.zip
+*.csv
+*.png
+
+# Ignore Python environment files
+__pycache__/
+.venv/
